@@ -5,4 +5,6 @@ With the closing of the recruitment and participation phase of MoleMapper, that 
 The MoleMapper team thanks all those who participated in the project. Special thanks to Prof. Sancy Leachman who championed
 the project at Oregon Health & Science University, Dan Webster the original author, Tracy Petrie and Ravi Samatham.
 
+Please note, the MoleMapper project is no longer undergoing active development.
+
 
