@@ -1,5 +1,3 @@
-# OHSU MoleMapper Final Release
-
 This is the final release of the MoleMapper (version 3.4) code which no longer contains the research components. Previously,
 MoleMapper used the Bridge platform from Sage Bionetworks to upload consented participant data to the MoleMapper project.
 With the closing of the recruitment and participation phase of MoleMapper, that code is no longer used. 
